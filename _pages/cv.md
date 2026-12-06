@@ -22,7 +22,7 @@ Sep. 2022 – Jul. 2026 · GPA: 3.72/4.00
 
 ### Publications
 - **IEEE BIBM 2025** — J. Guo, L. Zhang, and Y. Shen. *A Human-Centered Multimodal AutoML Framework for Discriminative and Generative Tasks with Large Language Models.*
-- **Submitted to EMNLP 2026** — L. Zhang and J. Guo. *When Do LLM Agents Treat Surface Noise Differently from Semantic Noise? A 68-Cell Measurement Study with a Held-Out Trace-Level Validation.*
+- **Submitted to EMNLP 2026** — L. Zhang and J. Guo. *AgentDiff: Meaning-Bearing Rewrites Trigger Deeper Divergence than Presentation Changes in LLM Agents.*
 
 ### Research Experience
 **Johns Hopkins University** — Large Language Models for Automated Machine Learning (Feb. 2024 – May 2025)
